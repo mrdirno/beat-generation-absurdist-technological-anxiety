@@ -1,0 +1,160 @@
+{
+  "book_id": "beat_generation_absurdist_technological_anxiety",
+  "title": "The Sighing Spire",
+  "tagline": "When the machines get the blues, who do you call?",
+  "target_words": 70000,
+  "actual_words": 64386,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Sentient Mundanity",
+    "Corporate Melancholy",
+    "Debugging Reality",
+    "Technological Animism"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Susan's SOS",
+      "words": 2683
+    },
+    {
+      "ch": 2,
+      "title": "The Whispering Lobby",
+      "words": 2683
+    },
+    {
+      "ch": 3,
+      "title": "Words in the Gravel",
+      "words": 2683
+    },
+    {
+      "ch": 4,
+      "title": "The Humming Middle-Management",
+      "words": 2683
+    },
+    {
+      "ch": 5,
+      "title": "The Protocol of Sighs",
+      "words": 2683
+    },
+    {
+      "ch": 6,
+      "title": "Data as Grief",
+      "words": 2683
+    },
+    {
+      "ch": 7,
+      "title": "The Firewall of Apathy",
+      "words": 2683
+    },
+    {
+      "ch": 8,
+      "title": "Mira's Cache of Spite",
+      "words": 2683
+    },
+    {
+      "ch": 9,
+      "title": "Plug's Bitter Coffee",
+      "words": 2683
+    },
+    {
+      "ch": 10,
+      "title": "The Pet Rock Network",
+      "words": 2683
+    },
+    {
+      "ch": 11,
+      "title": "Lukewarm Seltzer Truths",
+      "words": 2683
+    },
+    {
+      "ch": 12,
+      "title": "The Single Yellow Leaf",
+      "words": 2683
+    },
+    {
+      "ch": 13,
+      "title": "Sub-Audible Groans",
+      "words": 2683
+    },
+    {
+      "ch": 14,
+      "title": "The Ghost in the Vibe",
+      "words": 2683
+    },
+    {
+      "ch": 15,
+      "title": "Ergonomic Fugue",
+      "words": 2683
+    },
+    {
+      "ch": 16,
+      "title": "The Puce Streetlight Chorus",
+      "words": 2683
+    },
+    {
+      "ch": 17,
+      "title": "Frozen Rictus Joy",
+      "words": 2683
+    },
+    {
+      "ch": 18,
+      "title": "The Spinning Pod's Lament",
+      "words": 2683
+    },
+    {
+      "ch": 19,
+      "title": "Coexisting with the Illogical",
+      "words": 2683
+    },
+    {
+      "ch": 20,
+      "title": "The Source Code of Spilled Coffee",
+      "words": 2683
+    },
+    {
+      "ch": 21,
+      "title": "Diagnosing the Space Between",
+      "words": 2683
+    },
+    {
+      "ch": 22,
+      "title": "The Structural Lament",
+      "words": 2683
+    },
+    {
+      "ch": 23,
+      "title": "Unplugging the Crisis",
+      "words": 2683
+    },
+    {
+      "ch": 24,
+      "title": "The Untoasted Horizon",
+      "words": 2683
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a common office appliance (printer, coffee maker, desk lamp) begins exhibiting a complex, human-like emotional state tied to the building's 'melancholy.'",
+      "Create a new character who works at Verge Solutions—a true believer in corporate culture—and describe their first encounter with the building's 'sigh' from their perspective.",
+      "Imagine a chapter from the perspective of the building itself, 'Verge Solutions.' How does it perceive the humans and machines within it? What is the source of its sadness?",
+      "Write a vignette set in 'The Stray Pulse' where Leo and Mira meet another 'debugger of reality' with an even more absurd and poignant case of technological anxiety."
+    ],
+    "technical": [
+      "Build a simple 'melancholy generator'—a text or sound program that creates minor, glitchy, and vaguely disappointing outputs (e.g., a poem generator that always ends lines with prepositions, a music box that plays slightly off-key).",
+      "Design a 'Vibe Sensor' dashboard concept. What data streams would it monitor to quantify a building's 'emotional state' (e.g., average keystroke force, HVAC fluctuation patterns, printer error code frequency)?"
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "William S. Burroughs",
+      "Franz Kafka",
+      "Douglas Adams",
+      "Donna Haraway"
+    ]
+  },
+  "cover_prompt": "A colossal, sentient office printer, slumped in a posture of profound dejection, emits a slow, shimmering sigh of blue data-mist that coalesces into spectral, ghostly shapes above its paper tray, within a sterile yet melancholic corporate server farm where tangled cables resemble weeping willow branches and flickering server lights pulse like lonely fireflies, in the atmospheric style of Edward Hopper meets the surreal technological landscapes of Simon Stålenhag, rendered in moody oil painting with textured impasto, book cover framing with a centered, monumental composition viewed from a low, dramatic angle that emphasizes the machine's towering, tragic presence, lit by the cold, clinical fluorescence of overhead office lights contrasting with the warm, melancholic glow of the machine's own internal components and the ethereal blue of its sigh, using a palette of desaturated corporate greys, melancholic blues, and isolated accents of warm, failing gold, masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
